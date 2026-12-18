@@ -196,3 +196,9 @@ release asset. Source and tests are not needed on Home Assistant.
 Published by [peacode](https://peacode.com), a registered trademark.
 The software license does not grant trademark rights. See [AUTHORS](AUTHORS.md).
 Not affiliated with Home Assistant or Fully Kiosk Browser.
+
+## AI-assisted development
+
+Generative AI tools assisted with parts of the design, implementation, tests,
+and documentation. The maintainer remains responsible for review, testing, and
+releases.

@@ -210,3 +210,9 @@ Quellcode und Tests müssen nicht auf Home Assistant installiert werden.
 Die Softwarelizenz gewährt keine Markenrechte. Keine Verbindung zu Home Assistant
 oder Fully Kiosk Browser. [Mitwirken](../CONTRIBUTING.md) ·
 [Änderungen](../CHANGELOG.md) · [Sicherheit](../SECURITY.md).
+
+## KI-Unterstützung
+
+Bei Entwurf, Implementierung, Tests und Dokumentation kamen teilweise
+generative KI-Werkzeuge zum Einsatz. Der Maintainer bleibt für Prüfung, Tests
+und Veröffentlichungen verantwortlich.
